@@ -1,5 +1,5 @@
 format,1
-generatedAtUtc,2026-11-23T17:10:12Z
+generatedAtUtc,2026-12-01T14:00:30Z
 years,2026,2027,2028
 holiday,2026-01-01,1월1일
 holiday,2026-02-16,설날
